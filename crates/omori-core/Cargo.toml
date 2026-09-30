@@ -1,0 +1,9 @@
+[package]
+name = "omori-core"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+description = "Seismicity statistics and aftershock (ETAS) modelling — core algorithms, no I/O"
+
+[dependencies]
+forge-core = { workspace = true }

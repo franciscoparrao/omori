@@ -1,0 +1,1 @@
+cluster2000x.f: Reasenberg (USGS, dominio publico), descargado 2026-07-12 de https://escweb.wr.usgs.gov/content/software/cluster2000/cluster2000x.f — referencia del port en crates/omori-core/src/decluster.rs

@@ -1,0 +1,19 @@
+[workspace]
+resolver = "2"
+members = ["crates/omori-core", "crates/omori-cli"]
+
+[workspace.package]
+version = "0.1.0"
+edition = "2021"
+license = "MIT OR Apache-2.0"
+repository = "https://github.com/franciscoparrao/omori"
+
+# Reuso del ecosistema (patrón nowcast: path-dep a motores hermanos):
+[workspace.dependencies]
+# forge: optimizador determinista del ecosistema (MLE de ETAS). Publicado en
+# crates.io como `metalforge`; la lib se importa como `forge_core`.
+forge-core = { path = "../forge/forge-core", package = "metalforge" }
+
+# Pendientes de integrar (ver CLAUDE.md):
+# pointproc     = { path = "../pointproc" }   # ETAS = proceso puntual autoexcitante
+# surtgis-core  = { path = "../surtgis" }      # grillado de tasas de sismicidad

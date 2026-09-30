@@ -1,0 +1,13 @@
+[package]
+name = "omori-cli"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+description = "CLI for omori — seismicity statistics and ETAS"
+
+[[bin]]
+name = "omori"
+path = "src/main.rs"
+
+[dependencies]
+omori-core = { path = "../omori-core" }
