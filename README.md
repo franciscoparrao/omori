@@ -41,3 +41,16 @@ python3 validation/compare_etas.py                        # paridad vs numpy/sci
 
 Formato del CSV: columnas `time,lon,lat,depth,mag` (tiempo en días decimales;
 `#` comenta; encabezado opcional).
+
+## Licencia
+
+El código se distribuye bajo MIT o Apache-2.0, a elección de quien lo use (`LICENSE-MIT`, `LICENSE-APACHE`).
+
+### Datos de terceros
+
+- `data/iquique2014.csv`: catálogo USGS ComCat (dominio público, U.S. Geological Survey).
+- `validation/reference/cluster2000x*.f`: código Fortran cluster2000x del USGS (dominio público).
+
+## Citación
+
+Parra, F. (2026). omori. https://github.com/franciscoparrao/omori

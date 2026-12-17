@@ -3,3 +3,9 @@ Cargo.lock
 /validation/.venv
 /validation/reference/cluster2000x
 /.claude/
+
+# Notas internas de desarrollo (no se publican)
+CLAUDE.md
+PROMPT_INICIO.md
+CLAUDE.local.md
+.cargo/config.toml

@@ -12,7 +12,7 @@ repository = "https://github.com/franciscoparrao/omori"
 [workspace.dependencies]
 # forge: optimizador determinista del ecosistema (MLE de ETAS). Publicado en
 # crates.io como `metalforge`; la lib se importa como `forge_core`.
-forge-core = { path = "../forge/forge-core", package = "metalforge" }
+forge-core = { version = "0.4", package = "metalforge" }
 
 # Pendientes de integrar (ver CLAUDE.md):
 # pointproc     = { path = "../pointproc" }   # ETAS = proceso puntual autoexcitante
