@@ -53,4 +53,8 @@ El código se distribuye bajo MIT o Apache-2.0, a elección de quien lo use (`LI
 
 ## Citación
 
-Parra, F. (2026). omori. https://github.com/franciscoparrao/omori
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25545538.svg)](https://doi.org/10.5281/zenodo.25545538)
+
+Parra, F. (2026). omori: earthquake catalogue statistics and aftershock (ETAS) modelling in Rust (v0.1.0). Zenodo. https://doi.org/10.5281/zenodo.25545538
+
+GitHub muestra la cita en formato APA y BibTeX desde `CITATION.cff` («Cite this repository»).

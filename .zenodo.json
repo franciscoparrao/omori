@@ -1,0 +1,34 @@
+{
+  "title": "omori: earthquake catalogue statistics and aftershock (ETAS) modelling in Rust",
+  "description": "Earthquake catalogue statistics in Rust: Gutenberg-Richter b-value (Aki-Utsu and Weichert estimators), magnitude of completeness (MAXC, GFT, MBS), modified Omori-Utsu law, declustering (Gardner-Knopoff, Reasenberg) and ETAS aftershock modelling. Part of a seismic hazard and risk engine family (omori, tremor, asperity, fragility, exposure-chile) built around the SurtGIS geospatial library.",
+  "upload_type": "software",
+  "access_right": "open",
+  "license": "MIT",
+  "language": "eng",
+  "version": "0.1.0",
+  "creators": [
+    {
+      "name": "Parra, Francisco",
+      "affiliation": "Department of Informatics Engineering, Universidad de Santiago de Chile, Santiago, Chile",
+      "orcid": "0009-0006-0435-1854"
+    }
+  ],
+  "keywords": [
+    "seismology",
+    "earthquake catalogue",
+    "Gutenberg-Richter",
+    "b-value",
+    "ETAS",
+    "aftershocks",
+    "declustering",
+    "Rust"
+  ],
+  "communities": [],
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/franciscoparrao/omori/tree/v0.1.0",
+      "relation": "isIdenticalTo",
+      "scheme": "url"
+    }
+  ]
+}
